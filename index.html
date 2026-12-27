@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikhaar Cosmetics — Nikhaar Jo Nazar Aaye</title>
+<meta name="description" content="Nikhaar Cosmetics — lipstick, foundation, skincare. Apna shade khud dhoondein, glow slider dekhein, WhatsApp par order karein. Sample website.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--blush:#f7e3e8;--rose:#c94f7c;--deep:#5b2140;--gold:#c9a24b;--cream:#fffaf7}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;background:var(--cream);color:#3d2432;overflow-x:hidden}
+h1,h2,h3{font-family:"Cormorant Garamond","Playfair Display",Georgia,serif;font-weight:600}
+a{color:inherit;text-decoration:none}
+.sample{background:var(--deep);color:#f7e3e8;text-align:center;font-size:.82rem;padding:.5rem 1rem;letter-spacing:.08em}
+header{position:sticky;top:0;z-index:60;display:flex;justify-content:space-between;align-items:center;padding:.85rem 5vw;background:rgba(255,250,247,.93);backdrop-filter:blur(10px);border-bottom:1px solid #eed3dc}
+.logo{font-family:Georgia,serif;font-size:1.7rem;color:var(--deep);letter-spacing:.06em}
+.logo span{color:var(--rose);font-style:italic}
+nav{display:flex;gap:1.6rem;font-size:.95rem}
+nav a:hover{color:var(--rose)}
+.head-btn{background:linear-gradient(120deg,var(--rose),#a83a66);color:#fff;padding:.65rem 1.4rem;border-radius:999px;font-weight:700;box-shadow:0 8px 20px rgba(201,79,124,.4);transition:transform .2s}
+.head-btn:hover{transform:translateY(-2px)}
+/* HERO — soft arch luxury */
+.hero{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;padding:3.8rem 5vw 4.6rem;background:
+ radial-gradient(640px 440px at 88% 12%,rgba(201,79,124,.22),transparent 62%),
+ radial-gradient(520px 380px at 6% 92%,rgba(201,162,75,.20),transparent 60%),linear-gradient(160deg,#fdf0f3,var(--cream))}
+.sparkle{position:absolute;color:var(--gold);animation:twinkle 2.6s ease-in-out infinite;pointer-events:none}
+@keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.25) rotate(24deg)}}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.76rem;color:var(--rose);font-weight:700}
+.hero h1{font-size:clamp(2.8rem,6vw,4.7rem);line-height:1.04;color:var(--deep);margin:.7rem 0 1rem}
+.hero h1 em{color:var(--rose)}
+.hero p{font-size:1.1rem;line-height:1.75;color:#6d4a5c;max-width:30rem}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{display:inline-block;padding:.98rem 2rem;border-radius:999px;font-weight:700;font-size:1rem;border:2px solid var(--rose);cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn-rose{background:linear-gradient(120deg,var(--rose),#a83a66);color:#fff;box-shadow:0 12px 28px rgba(201,79,124,.42)}
+.btn-ghost{background:transparent;color:var(--rose)}
+.btn:hover{transform:translateY(-3px)}
+.chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.7rem}
+.chip{background:#fff;border:1.5px solid #eed3dc;color:var(--deep);padding:.48rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;box-shadow:0 6px 16px rgba(91,33,64,.08);animation:floaty 3.6s ease-in-out infinite}
+.chip:nth-child(2){animation-delay:.6s}.chip:nth-child(3){animation-delay:1.2s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.arch-stage{display:grid;place-items:center}
+.arch{position:relative;width:min(400px,86vw);aspect-ratio:.78;border-radius:999px 999px 26px 26px;background:linear-gradient(170deg,#f3c6d4,#e58bab 55%,#c94f7c);box-shadow:0 36px 64px rgba(91,33,64,.32),inset 0 0 0 10px rgba(255,255,255,.35);display:grid;place-items:center;overflow:hidden}
+.arch::after{content:"";position:absolute;inset:16px;border:2px solid rgba(255,255,255,.65);border-radius:999px 999px 20px 20px;pointer-events:none}
+.lipstick-big{width:58%;filter:drop-shadow(0 24px 26px rgba(91,33,64,.45));animation:bob 4.2s ease-in-out infinite;transition:transform .3s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+.arch-label{position:absolute;bottom:1.3rem;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.94);color:var(--deep);padding:.55rem 1.3rem;border-radius:999px;font-weight:700;white-space:nowrap;box-shadow:0 10px 22px rgba(91,33,64,.25)}
+/* marquee */
+.marquee{background:var(--deep);color:#f7e3e8;overflow:hidden;padding:.7rem 0}
+.marquee-track{display:flex;gap:2.8rem;white-space:nowrap;width:max-content;animation:scrollX 26s linear infinite;letter-spacing:.22em;text-transform:uppercase;font-size:.8rem}
+@keyframes scrollX{to{transform:translateX(-50%)}}
+section{padding:4.4rem 5vw}
+.sec-head{max-width:42rem;margin-bottom:2.1rem}
+.sec-head h2{font-size:clamp(2rem,4.6vw,3.1rem);color:var(--deep);margin:.45rem 0 .55rem}
+.sec-head p{color:#7a5568;line-height:1.72;font-size:1.04rem}
+/* SHADE FINDER */
+.shade-wrap{display:grid;grid-template-columns:380px 1fr;gap:2.4rem;align-items:start;background:#fff;border:1.5px solid #eed3dc;border-radius:30px;padding:2.2rem;box-shadow:0 24px 50px rgba(91,33,64,.10)}
+.shade-preview{text-align:center}
+.shade-arch{width:min(260px,70vw);aspect-ratio:.8;margin:0 auto;border-radius:999px 999px 22px 22px;display:grid;place-items:center;transition:background .45s;box-shadow:inset 0 0 0 8px rgba(255,255,255,.4),0 22px 40px rgba(91,33,64,.22)}
+.shade-arch svg{width:52%}
+.shade-name{font-family:Georgia,serif;font-size:1.55rem;color:var(--deep);margin-top:1.1rem}
+.shade-desc{color:#7a5568;line-height:1.6;margin:.35rem 0 .6rem}
+.shade-price{font-size:1.7rem;font-weight:800;color:var(--rose)}
+.swatches{display:flex;flex-wrap:wrap;gap:.85rem;margin:1.1rem 0 1.6rem}
+.swatch{width:58px;height:58px;border-radius:50%;border:3px solid #fff;cursor:pointer;box-shadow:0 8px 18px rgba(91,33,64,.25);transition:transform .18s;position:relative}
+.swatch:hover{transform:scale(1.16)}
+.swatch.on{transform:scale(1.18);box-shadow:0 0 0 3px var(--rose),0 10px 22px rgba(91,33,64,.3)}
+.skin-row{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.skin-btn{padding:.68rem 1.25rem;border-radius:999px;border:2px solid #eed3dc;background:#fff;font-family:inherit;font-size:.95rem;cursor:pointer;transition:all .18s;min-height:48px;color:#3d2432}
+.skin-btn:hover{transform:translateY(-2px);border-color:var(--rose)}
+.skin-btn.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.skin-tip{background:var(--blush);border-radius:16px;padding:1rem 1.2rem;line-height:1.65;color:var(--deep);margin-bottom:1.5rem}
+.add-btn{background:linear-gradient(120deg,var(--rose),#a83a66);color:#fff;border:none;padding:1rem 2rem;border-radius:999px;font-family:inherit;font-size:1.03rem;font-weight:700;cursor:pointer;box-shadow:0 12px 26px rgba(201,79,124,.4);transition:transform .2s}
+.add-btn:hover{transform:translateY(-3px)}
+/* BEFORE / AFTER GLOW SLIDER */
+.glow-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.glow-box{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 28px 54px rgba(91,33,64,.24);aspect-ratio:4/3.4;user-select:none}
+.glow-layer{position:absolute;inset:0;display:grid;place-items:center}
+.glow-before{background:linear-gradient(160deg,#cbb7ad,#a98d80)}
+.glow-after{background:linear-gradient(160deg,#f6c9d8,#e58bab 60%,#c94f7c);clip-path:inset(0 0 0 50%)}
+.glow-layer .face{font-size:clamp(5rem,14vw,8.5rem);line-height:1}
+.glow-before .face{filter:grayscale(.75) brightness(.88)}
+.glow-after .face{filter:drop-shadow(0 0 26px rgba(255,255,255,.75))}
+.glow-tag{position:absolute;top:1rem;padding:.4rem 1rem;border-radius:999px;background:rgba(255,255,255,.92);color:var(--deep);font-weight:700;font-size:.85rem;z-index:3}
+.glow-tag.l{left:1rem}.glow-tag.r{right:1rem}
+.glow-handle{position:absolute;top:0;bottom:0;left:50%;width:4px;background:#fff;z-index:4;transform:translateX(-50%);box-shadow:0 0 18px rgba(0,0,0,.35)}
+.glow-handle::after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:#fff;color:var(--rose);display:grid;place-items:center;font-size:1.3rem;font-weight:800;box-shadow:0 10px 24px rgba(91,33,64,.35)}
+input[type=range].glow-range{width:100%;margin-top:1.2rem;accent-color:var(--rose);height:36px;cursor:pointer}
+.glow-note{color:#7a5568;line-height:1.72;font-size:1.04rem}
+.glow-note li{margin:.55rem 0 .55rem 1.2rem}
+/* PRODUCTS */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
+.card{background:#fff;border:1.5px solid #eed3dc;border-radius:24px;padding:1.6rem;text-align:center;transition:transform .28s,box-shadow .28s}
+.card:hover{transform:translateY(-9px) rotate(-.6deg);box-shadow:0 26px 46px rgba(91,33,64,.18)}
+.card .art{width:104px;height:104px;margin:0 auto .9rem;border-radius:50%;display:grid;place-items:center;font-size:2.9rem}
+.card h3{font-size:1.35rem;color:var(--deep)}
+.card p{color:#7a5568;font-size:.93rem;line-height:1.58;margin:.4rem 0 .8rem}
+.card .pr{font-size:1.3rem;font-weight:800;color:var(--rose)}
+.card button{margin-top:.85rem;background:var(--deep);color:#fff;border:none;padding:.72rem 1.5rem;border-radius:999px;font-family:inherit;font-weight:700;cursor:pointer;transition:all .2s;min-height:48px}
+.card button:hover{background:var(--rose);transform:translateY(-2px)}
+/* ORDER */
+.order-wrap{display:grid;grid-template-columns:1fr 400px;gap:2.2rem;align-items:start}
+form.card2{background:#fff;border:1.5px solid #eed3dc;border-radius:26px;padding:1.9rem;text-align:left}
+form.card2 label{display:block;font-weight:700;color:var(--deep);margin:1rem 0 .35rem}
+form.card2 input,form.card2 select,form.card2 textarea{width:100%;padding:.88rem 1rem;border-radius:13px;border:1.5px solid #eed3dc;background:var(--cream);font-family:inherit;font-size:1rem;color:#3d2432}
+form.card2 input:focus,form.card2 select:focus,form.card2 textarea:focus{outline:2px solid var(--rose)}
+.slip{background:linear-gradient(165deg,var(--deep),#3f1530);color:#f7e3e8;border-radius:26px;padding:1.85rem;position:sticky;top:96px;box-shadow:0 28px 52px rgba(91,33,64,.38)}
+.slip h3{text-align:center;font-size:1.4rem;border-bottom:1.5px dashed rgba(247,227,232,.5);padding-bottom:.85rem;margin-bottom:1rem}
+.slip .row{display:flex;justify-content:space-between;gap:.8rem;padding:.44rem 0;font-size:.97rem;align-items:center}
+.slip .empty{color:#d9a9bf;font-style:italic;text-align:center;padding:.7rem 0}
+.rm{background:transparent;border:1.5px solid rgba(247,227,232,.55);color:#f7e3e8;width:30px;height:30px;border-radius:50%;cursor:pointer;flex:none}
+.slip .total{border-top:1.5px dashed rgba(247,227,232,.5);margin-top:.85rem;padding-top:.95rem;font-size:1.4rem;font-weight:800;color:#f3c6d4}
+.slip .pay{font-size:.86rem;color:#d9a9bf;margin-top:.8rem;line-height:1.65}
+.wa-btn{width:100%;margin-top:1.15rem;background:#1faa55;color:#fff;border:none;padding:1.05rem;border-radius:15px;font-family:inherit;font-size:1.04rem;font-weight:800;cursor:pointer;transition:transform .2s}
+.wa-btn:hover{transform:scale(1.02)}
+footer{padding:2.3rem 5vw;background:var(--deep);color:#e5c3d2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.93rem}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .72s ease,transform .72s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:920px){
+nav{display:none}
+.hero,.shade-wrap,.glow-wrap,.order-wrap{grid-template-columns:1fr}
+.slip{position:static}
+section{padding:3.2rem 5vw}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+html{scroll-behavior:auto}.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="sample">SAMPLE WEBSITE — Products aur qeematein sample hain, asal qeematein store se confirm karein.</div>
+<header>
+  <a class="logo" href="#">Nikhaar <span>Cosmetics</span></a>
+  <nav><a href="#shade">Shade Finder</a><a href="#glow">Glow</a><a href="#products">Products</a><a href="#order">Order</a></nav>
+  <a class="head-btn" href="#order">Order Karein</a>
+</header>
+
+<div class="hero" id="hero">
+  <div>
+    <div class="eyebrow">Beauty • Skincare • Makeup</div>
+    <h1>Nikhaar Jo<br><em>Nazar Aaye</em> ✨</h1>
+    <p>Apni skin tone ke hisab se perfect shade dhoondein, lipstick ka rang live badal kar dekhein, aur pasandida products WhatsApp par mangwayein — ghar baithe.</p>
+    <div class="hero-cta">
+      <a class="btn btn-rose" href="#shade">💄 Apna Shade Dhoondein</a>
+      <a class="btn btn-ghost" href="#products">Products Dekhein</a>
+    </div>
+    <div class="chips"><span class="chip">🌸 Skin-Friendly</span><span class="chip">💋 Long-Lasting Shades</span><span class="chip">🛵 Home Delivery</span></div>
+  </div>
+  <div class="arch-stage">
+    <div class="arch">
+      <div id="heroLip"></div>
+      <div class="arch-label" id="heroShadeLabel">Gulabi Khwab — Rs 1,450</div>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+<section id="shade">
+  <div class="sec-head reveal">
+    <div class="eyebrow">Shade Finder</div>
+    <h2>Apna Perfect Shade Chunein</h2>
+    <p>Pehle apni skin tone batayein, phir rangon par click karke dekhein — lipstick aur background dono usi shade ke ho jayenge.</p>
+  </div>
+  <div class="shade-wrap reveal">
+    <div class="shade-preview">
+      <div class="shade-arch" id="shadeArch"><div id="shadeLip"></div></div>
+      <div class="shade-name" id="shadeName"></div>
+      <p class="shade-desc" id="shadeDesc"></p>
+      <div class="shade-price" id="shadePrice"></div>
+    </div>
+    <div>
+      <h3 style="color:var(--deep);font-size:1.35rem;margin-bottom:.8rem">1️⃣ Aapki Skin Tone?</h3>
+      <div class="skin-row" id="skinRow"></div>
+      <div class="skin-tip" id="skinTip"></div>
+      <h3 style="color:var(--deep);font-size:1.35rem">2️⃣ Shade Par Click Karein</h3>
+      <div class="swatches" id="swatches"></div>
+      <button class="add-btn" id="addShadeBtn">+ Yeh Shade Slip Mein Dalein</button>
+    </div>
+  </div>
+</section>
+
+<section id="glow" style="background:#fdf0f3">
+  <div class="sec-head reveal">
+    <div class="eyebrow">Glow Slider</div>
+    <h2>Pehle Aur Baad — Khud Ghumayein</h2>
+    <p>Slider ko left-right ghumayein aur nikhaar ka farq dekhein. (Yeh sirf demo visual hai, asal nateeja skin aur product par munhasir hai.)</p>
+  </div>
+  <div class="glow-wrap">
+    <div class="reveal">
+      <div class="glow-box" id="glowBox">
+        <div class="glow-layer glow-before"><span class="face">😐</span></div>
+        <div class="glow-layer glow-after" id="glowAfter"><span class="face">😊</span></div>
+        <span class="glow-tag l">Pehle</span><span class="glow-tag r">Nikhaar Ke Baad</span>
+        <div class="glow-handle" id="glowHandle"></div>
+      </div>
+      <input type="range" class="glow-range" id="glowRange" min="0" max="100" value="50" aria-label="Glow slider">
+    </div>
+    <div class="reveal">
+      <h3 style="font-size:1.7rem;color:var(--deep);margin-bottom:.6rem">Roz Ka Nikhaar Routine</h3>
+      <ul class="glow-note">
+        <li><b>Subah:</b> halka cleanser, phir moisturizer aur sunscreen.</li>
+        <li><b>Makeup se pehle:</b> primer lagayein, foundation shade gardan se match karein.</li>
+        <li><b>Raat:</b> makeup saaf karke serum — neend mein skin repair hoti hai.</li>
+        <li><b>Haftay mein 2 dafa:</b> naram scrub, zyada ragadna nahi.</li>
+      </ul>
+      <a class="btn btn-rose" href="#products" style="margin-top:1.2rem">Routine Ke Products ↓</a>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="sec-head reveal">
+    <div class="eyebrow">Collection</div>
+    <h2>Pasandeeda Products</h2>
+    <p><b>Slip Mein Dalein</b> dabayein — product aapki order slip mein shamil ho jayega. Qeematein sample hain.</p>
+  </div>
+  <div class="grid" id="productGrid"></div>
+</section>
+
+<section id="order" style="background:#fdf0f3">
+  <div class="sec-head reveal">
+    <div class="eyebrow">Order</div>
+    <h2>Order Bhejein</h2>
+    <p>Slip check karein, tafseel likhein aur WhatsApp par bhej dein — nikhaar ghar pohanch jayega.</p>
+  </div>
+  <div class="order-wrap">
+    <form class="card2 reveal">
+      <label for="fName">Aapka Naam *</label>
+      <input id="fName" required placeholder="Misal: Mahnoor Fatima" autocomplete="name">
+      <label for="fPhone">Mobile Number *</label>
+      <input id="fPhone" required placeholder="03xx xxxxxxx" inputmode="tel" autocomplete="tel">
+      <label for="fAddr">Delivery Pata *</label>
+      <textarea id="fAddr" rows="2" required placeholder="Ghar / gali / mohalla / sheher"></textarea>
+      <label for="fPay">Payment Tareeqa</label>
+      <select id="fPay"><option>Cash on Delivery</option><option>JazzCash</option><option>Easypaisa</option></select>
+    </form>
+    <div class="slip reveal">
+      <h3>💄 Order Slip</h3>
+      <div id="slipRows"></div>
+      <div class="row total"><span>Total</span><span id="slipTotal">Rs 0</span></div>
+      <p class="pay">💵 Cash on Delivery &nbsp;•&nbsp; 📱 JazzCash &nbsp;•&nbsp; 📱 Easypaisa<br>Delivery charges sheher ke hisab se confirm honge. Sample qeematein.</p>
+      <button class="wa-btn" id="waBtn">💬 WhatsApp Par Order Bhejein</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>✨ <b id="footName">Nikhaar Cosmetics</b> — Sample website</span>
+  <span>Order: <a href="https://wa.me/923058545286" target="_blank" rel="noopener">0305 8545286</a></span>
+</footer>
+
+<script>
+/* ================= CLIENT SETTINGS / CONFIG =================
+   Sirf yahan se badlein: business naam, WhatsApp number,
+   shades, products aur qeematein.                             */
+const CONFIG = {
+  businessName: "Nikhaar Cosmetics",
+  whatsapp: "923058545286",
+  skinTones: [
+    { name:"Gori (Fair)",     tip:"💡 Gori skin par halke gulabi aur nude shades boht khilte hain. Gehray laal shaam ke liye rakhein." },
+    { name:"Gehuwaan (Medium)", tip:"💡 Gehuwaan rang par coral, rose aur mauve shades behtareen lagte hain — roz ke liye perfect." },
+    { name:"Sanwali (Deep)",  tip:"💡 Sanwali skin par gehray berry, maroon aur garam brown shades shandaar nikhaar dete hain." }
+  ],
+  shades: [
+    { name:"Gulabi Khwab",  color:"#e58bab", desc:"Naram gulabi — roz marra ka pyara sa rang.", price:1450 },
+    { name:"Laal Mehfil",   color:"#b81f3c", desc:"Gehra laal — shaadi aur mehfil ke liye shahi pasand.", price:1650 },
+    { name:"Coral Dhoop",   color:"#f07856", desc:"Garam coral — din ke look mein taazgi bhare.", price:1450 },
+    { name:"Mauve Shaam",   color:"#a05c7a", desc:"Dheema mauve — office aur shaam dono ke liye mozoon.", price:1550 },
+    { name:"Berry Raat",    color:"#7d2145", desc:"Gehra berry — bold aur pur-asar andaaz.", price:1650 },
+    { name:"Nude Sukoon",   color:"#c08a6d", desc:"Natural nude — 'no makeup' look ka saathi.", price:1350 },
+    { name:"Maroon Shaan",  color:"#6e1423", desc:"Classic maroon — har umar par jachta hai.", price:1550 },
+    { name:"Peach Noor",    color:"#f2a488", desc:"Halka peach — chehre par fori roshni.", price:1350 }
+  ],
+  products: [
+    { name:"Nikhaar Foundation", desc:"Halki coverage, natural finish — garmi mein bhi tika rahe.", price:2250, icon:"🧴", bg:"#f7e3e8" },
+    { name:"Glow Serum (Vitamin C)", desc:"Roz raat ko chand qatray — rangat mein nikhaar ke liye.", price:2850, icon:"💧", bg:"#fdf3d8" },
+    { name:"Rose Blush Compact", desc:"Gaalon par halki si gulabi taazgi, asaan blend.", price:1250, icon:"🌸", bg:"#fde7ee" },
+    { name:"Kajal — Jet Black", desc:"Gehra kala, phailta nahi — aankhon ki shaan.", price:650, icon:"👁️", bg:"#e8e4f5" },
+    { name:"Moisturizer Cream", desc:"Khushk skin ke liye naram, chipchipahat ke baghair.", price:1450, icon:"🫙", bg:"#e3f2e8" },
+    { name:"Makeup Brush Set (8 pcs)", desc:"Naram baal, mazboot handle — mukammal set.", price:1950, icon:"🖌️", bg:"#fdeeda" }
+  ]
+};
+/* =================== CONFIG KHATAM =================== */
+
+const rs = n => "Rs " + n.toLocaleString("en-PK");
+const cart = [];
+const state = { shade: CONFIG.shades[0], skin: CONFIG.skinTones[1] };
+
+document.getElementById("footName").textContent = CONFIG.businessName;
+
+/* sparkles */
+const hero = document.getElementById("hero");
+for(let i=0;i<16;i++){
+  const s = document.createElement("span");
+  s.className = "sparkle"; s.textContent = "✦";
+  s.style.left = (i*61)%96 + "%"; s.style.top = (i*37)%88 + "%";
+  s.style.fontSize = (0.9 + (i%4)*0.45) + "rem";
+  s.style.animationDelay = (i%6)*0.45 + "s";
+  hero.appendChild(s);
+}
+
+/* lipstick SVG — shade rang ke saath */
+function lipstickSVG(color, cls){
+  return `<svg class="${cls}" viewBox="0 0 200 340" role="img" aria-label="Lipstick">
+    <path d="M70 128 v-58 q0 -34 30 -52 l30 -16 v126 Z" fill="${color}"/>
+    <path d="M70 128 v-58 q0 -34 30 -52 l12 -6 v116 Z" fill="rgba(255,255,255,.28)"/>
+    <rect x="62" y="128" width="76" height="34" rx="5" fill="#c9a24b"/>
+    <rect x="54" y="162" width="92" height="150" rx="12" fill="#5b2140"/>
+    <rect x="54" y="196" width="92" height="10" fill="#c9a24b"/>
+    <text x="100" y="262" text-anchor="middle" fill="#f7e3e8" font-size="17" font-style="italic" font-family="Georgia">Nikhaar</text>
+  </svg>`;
+}
+
+/* marquee */
+const words = ["Shade Finder","Glow Serum","Long-Lasting","Cash on Delivery","JazzCash","Easypaisa","Naye Shades"];
+document.getElementById("marqueeTrack").innerHTML =
+  [...words,...words].map(w=>`<span>✦ ${w}</span>`).join("");
+
+function renderShade(){
+  document.getElementById("heroLip").innerHTML = lipstickSVG(state.shade.color, "lipstick-big");
+  document.getElementById("heroShadeLabel").textContent = state.shade.name + " — " + rs(state.shade.price);
+  document.getElementById("shadeLip").innerHTML = lipstickSVG(state.shade.color, "");
+  document.getElementById("shadeArch").style.background =
+    `linear-gradient(170deg, ${state.shade.color}55, ${state.shade.color})`;
+  document.getElementById("shadeName").textContent = state.shade.name;
+  document.getElementById("shadeDesc").textContent = state.shade.desc;
+  document.getElementById("shadePrice").textContent = rs(state.shade.price);
+  document.querySelectorAll("#swatches .swatch").forEach((b,i)=>
+    b.classList.toggle("on", CONFIG.shades[i]===state.shade));
+  document.querySelectorAll("#skinRow .skin-btn").forEach((b,i)=>
+    b.classList.toggle("on", CONFIG.skinTones[i]===state.skin));
+  document.getElementById("skinTip").textContent = state.skin.tip;
+}
+document.getElementById("skinRow").innerHTML = CONFIG.skinTones.map((s,i)=>
+  `<button type="button" class="skin-btn" data-i="${i}">${s.name}</button>`).join("");
+document.querySelectorAll("#skinRow .skin-btn").forEach(b=>b.addEventListener("click",()=>{
+  state.skin = CONFIG.skinTones[+b.dataset.i]; renderShade();
+}));
+document.getElementById("swatches").innerHTML = CONFIG.shades.map((s,i)=>
+  `<button type="button" class="swatch" data-i="${i}" title="${s.name}" aria-label="${s.name}" style="background:radial-gradient(circle at 32% 30%, #ffffff88, transparent 46%), ${s.color}"></button>`).join("");
+document.querySelectorAll("#swatches .swatch").forEach(b=>b.addEventListener("click",()=>{
+  state.shade = CONFIG.shades[+b.dataset.i]; renderShade();
+}));
+document.getElementById("addShadeBtn").addEventListener("click",()=>{
+  cart.push({ label: "Lipstick — " + state.shade.name + " (" + state.skin.name + ")", price: state.shade.price });
+  renderSlip();
+  document.getElementById("order").scrollIntoView({behavior:"smooth"});
+});
+
+/* glow slider */
+const range = document.getElementById("glowRange");
+function setGlow(v){
+  document.getElementById("glowAfter").style.clipPath = `inset(0 0 0 ${v}%)`;
+  document.getElementById("glowHandle").style.left = v + "%";
+}
+range.addEventListener("input", ()=> setGlow(range.value));
+const glowBox = document.getElementById("glowBox");
+function glowFromPointer(e){
+  const r = glowBox.getBoundingClientRect();
+  const v = Math.max(0, Math.min(100, (e.clientX - r.left) / r.width * 100));
+  range.value = v; setGlow(v);
+}
+glowBox.addEventListener("pointerdown", e=>{ glowBox.setPointerCapture(e.pointerId); glowFromPointer(e); });
+glowBox.addEventListener("pointermove", e=>{ if(e.buttons) glowFromPointer(e); });
+setGlow(50);
+
+/* products */
+document.getElementById("productGrid").innerHTML = CONFIG.products.map((p,i)=>`
+  <article class="card">
+    <div class="art" style="background:${p.bg}">${p.icon}</div>
+    <h3>${p.name}</h3><p>${p.desc}</p>
+    <div class="pr">${rs(p.price)}</div>
+    <button data-i="${i}">Slip Mein Dalein</button>
+  </article>`).join("");
+document.querySelectorAll("#productGrid button").forEach(b=>b.addEventListener("click",()=>{
+  const p = CONFIG.products[+b.dataset.i];
+  cart.push({ label: p.name, price: p.price }); renderSlip();
+  b.textContent = "✓ Shamil Ho Gaya"; setTimeout(()=>b.textContent="Slip Mein Dalein", 1000);
+}));
+
+/* slip */
+function renderSlip(){
+  const el = document.getElementById("slipRows");
+  el.innerHTML = cart.length ? cart.map((c,i)=>`
+    <div class="row"><span>${c.label}</span><span style="display:flex;gap:.5rem;align-items:center"><b>${rs(c.price)}</b>
+    <button class="rm" data-i="${i}" aria-label="Hatayein">✕</button></span></div>`).join("")
+    : `<div class="empty">Slip khaali hai — shade ya product shamil karein 💄</div>`;
+  el.querySelectorAll(".rm").forEach(b=>b.addEventListener("click",()=>{ cart.splice(+b.dataset.i,1); renderSlip(); }));
+  document.getElementById("slipTotal").textContent = rs(cart.reduce((s,c)=>s+c.price,0));
+}
+
+/* reveal */
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* WhatsApp */
+document.getElementById("waBtn").addEventListener("click",()=>{
+  const name = document.getElementById("fName").value.trim();
+  const phone = document.getElementById("fPhone").value.trim();
+  const addr = document.getElementById("fAddr").value.trim();
+  if(!cart.length){ alert("Pehle slip mein koi shade ya product shamil karein."); return; }
+  if(!name || !phone || !addr){ alert("Meherbani karke naam, mobile number aur pata lazmi likhein."); return; }
+  const lines = ["Assalam-o-Alaikum! " + CONFIG.businessName + " se order:", ""];
+  cart.forEach(c=>lines.push("• " + c.label + " — " + rs(c.price)));
+  lines.push("", "💰 Total: " + rs(cart.reduce((s,c)=>s+c.price,0)),
+    "Payment: " + document.getElementById("fPay").value,
+    "", "Naam: " + name, "Mobile: " + phone, "Pata: " + addr);
+  window.open("https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+});
+
+renderShade(); renderSlip();
+</script>
+</body>
+</html>
